@@ -1,0 +1,3 @@
+Welcome to the contest!
+Your task is to analyze the provided login page and data folder.
+Look for phishing indicators and explain your findings.
